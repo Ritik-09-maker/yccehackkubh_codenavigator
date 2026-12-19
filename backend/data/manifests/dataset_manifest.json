@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "project": "MED-04",
+  "phase": "phase-1-isl-dataset-and-preprocessing",
+  "storage_policy": {
+    "local_only": true,
+    "upload_to_supabase": false,
+    "raw_data_root": "backend/data/raw",
+    "processed_data_root": "backend/data/processed",
+    "splits_root": "backend/data/splits"
+  },
+  "datasets": [
+    {
+      "dataset_id": "include",
+      "dataset_name": "AI4Bharat INCLUDE",
+      "granularity": "isolated_sign_words",
+      "source": {
+        "organization": "AI4Bharat (IIT Madras)",
+        "code_repository": "https://github.com/AI4Bharat/INCLUDE",
+        "zenodo_record": "https://zenodo.org/records/4010759",
+        "huggingface_mirror": "https://huggingface.co/datasets/ai4bharat/INCLUDE"
+      },
+      "license": {
+        "dataset": "CC BY 4.0",
+        "companion_code": "MIT"
+      },
+      "vocabulary": {
+        "expected_class_count": 263,
+        "expected_category_count": 15,
+        "status": "pending_local_download",
+        "terms": []
+      },
+      "signer_ids": [],
+      "signer_ids_status": "pending_local_download",
+      "signer_metadata_note": "Performed by deaf signers from St. Louis School for the Deaf, Adyar, Chennai. Exact signer IDs must be parsed from downloaded split/metadata files rather than fabricated.",
+      "annotation_format": "category_and_word_class_directories_with_csv_splits",
+      "availability_status": "not_downloaded",
+      "local_path": "backend/data/raw/include"
+    },
+    {
+      "dataset_id": "include_50",
+      "dataset_name": "AI4Bharat INCLUDE-50",
+      "granularity": "isolated_sign_words",
+      "source": {
+        "organization": "AI4Bharat (IIT Madras)",
+        "code_repository": "https://github.com/AI4Bharat/INCLUDE",
+        "zenodo_record": "https://zenodo.org/records/4010759"
+      },
+      "license": {
+        "dataset": "CC BY 4.0",
+        "companion_code": "MIT"
+      },
+      "vocabulary": {
+        "expected_class_count": 50,
+        "status": "pending_local_download",
+        "terms": []
+      },
+      "signer_ids": [],
+      "signer_ids_status": "pending_local_download",
+      "signer_metadata_note": "50-word curated subset of INCLUDE. Exact signer IDs and train/test CSV indices must be extracted after downloading the archive.",
+      "annotation_format": "subset_class_list_and_video_class_directories",
+      "availability_status": "not_downloaded",
+      "local_path": "backend/data/raw/include_50"
+    },
+    {
+      "dataset_id": "isl_csltr",
+      "dataset_name": "ISL-CSLTR (Indian Sign Language Dataset for Continuous Sign Language Translation and Recognition)",
+      "granularity": "continuous_sentence_sequences",
+      "source": {
+        "contributors": "Navajeevan Residential School for the Deaf & SASTRA Deemed University",
+        "primary_host": "Mendeley Data (search: ISL-CSLTR Indian Sign Language Dataset for Continuous Sign Language Translation and Recognition)"
+      },
+      "license": {
+        "dataset": "CC BY 4.0"
+      },
+      "vocabulary": {
+        "expected_sentence_count": 100,
+        "expected_video_count": 700,
+        "status": "pending_local_download",
+        "terms": []
+      },
+      "signer_ids": [],
+      "signer_ids_status": "pending_local_download",
+      "signer_metadata_note": "7 signers across 100 spoken sentences. Exact signer IDs, sentence annotations, and boundary timestamps must be read from downloaded corpus files.",
+      "annotation_format": "signer_organized_continuous_videos_with_sentence_and_boundary_annotations",
+      "availability_status": "not_downloaded",
+      "local_path": "backend/data/raw/isl_csltr"
+    }
+  ]
+}

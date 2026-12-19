@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Isolates clinical telehealth evaluation vocabulary from training splits to prevent data leakage during model evaluation.",
+  "clinical_eval_isolation": true,
+  "allow_in_training_split": false,
+  "status": "awaiting_clinical_annotation_curation",
+  "reserved_clinical_domains": [
+    "symptoms_and_pain",
+    "vital_history_and_duration",
+    "medications_and_allergies",
+    "triage_and_urgency",
+    "consultation_instructions"
+  ],
+  "reserved_labels": [],
+  "reserved_glosses": []
+}
