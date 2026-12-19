@@ -1,0 +1,37 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python / Backend local artifacts & datasets (never commit raw videos or local datasets)
+backend/.venv/
+backend/.pytest_cache/
+backend/**/__pycache__/
+backend/data/raw/
+backend/data/processed/
+backend/data/splits/
+backend/data/med04.db*
+backend/data/private_media/
+backend/.env
+.env
+*.npz
